@@ -1,0 +1,35 @@
+digraph "models.statistics_manager.StatisticsManager.get_user_statistics"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="models.statistics_manager.\lStatisticsManager.get_user\l_statistics",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="models.statistics_manager.\lStatisticsManager.format\l_short_statistics",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#aaaa6ac7ba93dd260a7a6f90bf053949c",tooltip=" "];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="models.statistics_manager.\lStatisticsManager.format\l_user_statistics",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#a0a35593780457b15368fe9d6fe4994d3",tooltip=" "];
+  Node1 -> Node4 [id="edge3_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="models.statistics_manager.\lStatisticsManager.get_average_score",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#af7eb5cee4b63052b445f8bc9591228f9",tooltip=" "];
+  Node1 -> Node5 [id="edge4_Node000001_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="models.statistics_manager.\lStatisticsManager.get_best_score",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#a8fea62c84febec77dc1cfb68bd913865",tooltip=" "];
+  Node1 -> Node6 [id="edge5_Node000001_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="models.statistics_manager.\lStatisticsManager.get_category\l_statistics",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#a36ecf289ea79790d29fd9a595ed95668",tooltip=" "];
+  Node6 -> Node7 [id="edge6_Node000006_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="models.statistics_manager.\lStatisticsManager.get_best\l_category",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#a30e3576eec7aa21ba3a3d322dcf39cb3",tooltip=" "];
+  Node6 -> Node8 [id="edge7_Node000006_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="models.statistics_manager.\lStatisticsManager.get_worst\l_category",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#ac24f8d89a58b55ea73d3aa7e663dee4b",tooltip=" "];
+  Node1 -> Node9 [id="edge8_Node000001_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 [id="Node000009",label="models.statistics_manager.\lStatisticsManager.get_last\l_quiz_date",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#ac723bd240ca6cfef502c7ad3803b0768",tooltip=" "];
+  Node1 -> Node10 [id="edge9_Node000001_Node000010",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node10 [id="Node000010",label="models.statistics_manager.\lStatisticsManager.get_total\l_correct_answers",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#acf8cf983643d6d38ca447c302f2c957d",tooltip=" "];
+  Node1 -> Node11 [id="edge10_Node000001_Node000011",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node11 [id="Node000011",label="models.statistics_manager.\lStatisticsManager.get_total\l_questions_answered",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#add7e219d6fa9985f8ca3473350da329f",tooltip=" "];
+  Node1 -> Node12 [id="edge11_Node000001_Node000012",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node12 [id="Node000012",label="models.statistics_manager.\lStatisticsManager.get_total\l_sessions",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#ac3691f818711a55e21c2cbd94403d070",tooltip=" "];
+  Node1 -> Node1 [id="edge12_Node000001_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node13 [id="edge13_Node000001_Node000013",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node13 [id="Node000013",label="models.statistics_manager.\lStatisticsManager.get_worst_score",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1statistics__manager_1_1_statistics_manager.html#a1068726ff7615298aaf0f9daa04a13a1",tooltip=" "];
+}

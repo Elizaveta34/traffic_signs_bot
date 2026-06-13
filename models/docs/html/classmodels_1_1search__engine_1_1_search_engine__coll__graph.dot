@@ -1,0 +1,28 @@
+digraph "models.search_engine.SearchEngine"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",shape=plain,label=<<TABLE CELLBORDER="0" BORDER="1"><TR><TD COLSPAN="2" CELLPADDING="1" CELLSPACING="0">models.search_engine.Search<BR ALIGN="LEFT"/>Engine</TD></TR>
+<HR/>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">signs<BR ALIGN="LEFT"/></TD></TR>
+<HR/>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">__init__(self, List<BR ALIGN="LEFT"/> signs)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">List search_by_keyword<BR ALIGN="LEFT"/>(self, str keyword, bool<BR ALIGN="LEFT"/> case_sensitive=False)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">Optional[SignCategory]<BR ALIGN="LEFT"/> get_sign_by_name(self,<BR ALIGN="LEFT"/> str name, bool case_sensitive=<BR ALIGN="LEFT"/>False)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">List search_by_category<BR ALIGN="LEFT"/>(self, str category_key)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">List search_by_multiple<BR ALIGN="LEFT"/>_keywords(self, List[str]<BR ALIGN="LEFT"/> keywords, bool case_sensitive=<BR ALIGN="LEFT"/>False)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">List search_by_any<BR ALIGN="LEFT"/>_keyword(self, List<BR ALIGN="LEFT"/>[str] keywords, bool<BR ALIGN="LEFT"/> case_sensitive=False)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">List search_in_category<BR ALIGN="LEFT"/>(self, str category_key,<BR ALIGN="LEFT"/> str keyword, bool case<BR ALIGN="LEFT"/>_sensitive=False)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">Dict get_search_stats<BR ALIGN="LEFT"/>(self, str keyword)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">str highlight_keyword<BR ALIGN="LEFT"/>(self, str text, str<BR ALIGN="LEFT"/> keyword, bool case_sensitive<BR ALIGN="LEFT"/>=False)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">str format_search_results<BR ALIGN="LEFT"/>(self, List results, str<BR ALIGN="LEFT"/> keyword, int limit=20)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">str format_short_results<BR ALIGN="LEFT"/>(self, List results, int<BR ALIGN="LEFT"/> limit=10)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">Set[str] get_all_keywords<BR ALIGN="LEFT"/>(self)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">+</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">List[str] suggest_correction<BR ALIGN="LEFT"/>(self, str keyword, int max<BR ALIGN="LEFT"/>_suggestions=3)<BR ALIGN="LEFT"/></TD></TR>
+<TR><TD VALIGN="top" CELLPADDING="1" CELLSPACING="0">#</TD><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">bool _is_similar(self,<BR ALIGN="LEFT"/> str word1, str word2)<BR ALIGN="LEFT"/></TD></TR>
+</TABLE>>
+,height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
+}

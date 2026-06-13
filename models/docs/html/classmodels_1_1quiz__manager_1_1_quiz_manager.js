@@ -1,0 +1,27 @@
+var classmodels_1_1quiz__manager_1_1_quiz_manager =
+[
+    [ "__init__", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a8904efbd4003b4c7398530e1495f5aae", null ],
+    [ "_load_questions_from_db", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#ad9c45bc7480fc7885b53252169fbe979", null ],
+    [ "calculate_score", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a90ead84d2da7552713f115e480c22e4f", null ],
+    [ "check_answer", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a6f296300b34e10dc87ec6af9ab553f66", null ],
+    [ "create_quiz_session", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#adb95e469cc53faf139344bfebcc3782e", null ],
+    [ "format_answer_feedback", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a05995510327343df65eb70c6a2d93ba3", null ],
+    [ "format_question", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a284ba1dd216e066a568004057bb942aa", null ],
+    [ "format_result", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a6cd5e7155fb129646dd644432c089507", null ],
+    [ "format_short_result", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#ac159ad907108f10709060bd905129b66", null ],
+    [ "get_all_questions", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a46253051ad0525dcca2f1ddea6b8855e", null ],
+    [ "get_categories_list", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a79c8565ab92e2229b3f5b19229d2e6c8", null ],
+    [ "get_categories_stats", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a6494ca34776e8571dfcb713beeefc775", null ],
+    [ "get_correct_answer", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a2e7d9e3fb37dbbbfbf647c0b495b7803", null ],
+    [ "get_difficulty_stats", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a01c032c0366bf7faa4a7d0dea33b61f5", null ],
+    [ "get_explanation", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#af5372913f9a9da8d11f9d5be919e38e0", null ],
+    [ "get_question_by_id", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#acc1b79219500c9bb6ca5fc7aec25a719", null ],
+    [ "get_questions_by_category", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a4148b06714f69002e1e336f04ecfa900", null ],
+    [ "get_questions_count", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#ad0417c8e12dbf49837db470b0de44523", null ],
+    [ "get_questions_count_by_category", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#ad2e7c474191bd1b099f5b30cf58e8f56", null ],
+    [ "get_random_question", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a3ae55f8227857e33b12a2499806b1689", null ],
+    [ "is_empty", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a02de73724e3e95e3bc27cd3f7ae190e8", null ],
+    [ "reload_questions", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#a6d473e10bdccc7a909b6cdf82e67d4f1", null ],
+    [ "db", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#aa4c4542958008aa161b0c2c6275a536a", null ],
+    [ "questions_cache", "classmodels_1_1quiz__manager_1_1_quiz_manager.html#aa2eb4de3e363559101362cf856b003ed", null ]
+];

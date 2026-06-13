@@ -1,0 +1,25 @@
+var classmodels_1_1user__manager_1_1_user_manager =
+[
+    [ "__init__", "classmodels_1_1user__manager_1_1_user_manager.html#a3f0cab40aa3477b73cc737bc726cc5f6", null ],
+    [ "delete_user", "classmodels_1_1user__manager_1_1_user_manager.html#a3ce18289e800f0cd58690452fdd7397f", null ],
+    [ "format_user_info", "classmodels_1_1user__manager_1_1_user_manager.html#a8f8bf1dbe65de6244237b8503e2bf031", null ],
+    [ "format_user_list", "classmodels_1_1user__manager_1_1_user_manager.html#a25d43fb0cf2d3f18f8924c7afdf49c67", null ],
+    [ "format_user_stats_text", "classmodels_1_1user__manager_1_1_user_manager.html#ac3bfebac3b7172a73a84988122e870a8", null ],
+    [ "get_active_users_count", "classmodels_1_1user__manager_1_1_user_manager.html#a95c5aad6699b0c7759a05823190ae66f", null ],
+    [ "get_all_users", "classmodels_1_1user__manager_1_1_user_manager.html#ac3561d43c7cd361c360aaf6e9e022998", null ],
+    [ "get_inactive_users", "classmodels_1_1user__manager_1_1_user_manager.html#af3b2b3adfd77d4740f24c98b3783e542", null ],
+    [ "get_new_users_count", "classmodels_1_1user__manager_1_1_user_manager.html#a4e22c29e8997f622df64ad9aba3b7cfe", null ],
+    [ "get_recent_users", "classmodels_1_1user__manager_1_1_user_manager.html#a255f437f6b9e53c8330a88e22862193b", null ],
+    [ "get_user", "classmodels_1_1user__manager_1_1_user_manager.html#aa545a678ad1773a3e7966997c05654f3", null ],
+    [ "get_user_activity_stats", "classmodels_1_1user__manager_1_1_user_manager.html#aba3136b64cae92d77b91cb40337c3dcc", null ],
+    [ "get_user_count", "classmodels_1_1user__manager_1_1_user_manager.html#ad6d8324d111c680738bbbbfcf0c5a544", null ],
+    [ "get_user_display_name", "classmodels_1_1user__manager_1_1_user_manager.html#a03e92d07b0828d97ef15876c2e48979d", null ],
+    [ "get_user_status_text", "classmodels_1_1user__manager_1_1_user_manager.html#ad2f4a7c6dc6b2a5b0d7b4055b71a1a92", null ],
+    [ "is_admin", "classmodels_1_1user__manager_1_1_user_manager.html#adc94d44396a153c1315d87fd4d2c9da5", null ],
+    [ "is_user_exists", "classmodels_1_1user__manager_1_1_user_manager.html#a4f43d14c9743a6f0e9f3bf36320a586e", null ],
+    [ "register_user", "classmodels_1_1user__manager_1_1_user_manager.html#a162340487a3f22ef3010874e8c3c7674", null ],
+    [ "update_activity", "classmodels_1_1user__manager_1_1_user_manager.html#a4772fe861f830c50a092f4ff4f28b532", null ],
+    [ "update_user_info", "classmodels_1_1user__manager_1_1_user_manager.html#ae7aef39f50abb072282df6d56501ec53", null ],
+    [ "update_user_name", "classmodels_1_1user__manager_1_1_user_manager.html#a4a273d0002c4a0635da3ad4ebed30966", null ],
+    [ "db", "classmodels_1_1user__manager_1_1_user_manager.html#a2ed19580d6056320f92e8ca19eed3c52", null ]
+];

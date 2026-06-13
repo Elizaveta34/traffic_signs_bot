@@ -1,0 +1,12 @@
+digraph "models.quiz_manager.QuizManager.create_quiz_session"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="models.quiz_manager.Quiz\lManager.create_quiz_session",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Создать сессию викторины со случайными вопросами."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="models.quiz_manager.Quiz\lManager.get_questions\l_by_category",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classmodels_1_1quiz__manager_1_1_quiz_manager.html#a4148b06714f69002e1e336f04ecfa900",tooltip="Получить вопросы по категории."];
+}

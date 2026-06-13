@@ -1,0 +1,25 @@
+var classmodels_1_1statistics__manager_1_1_statistics_manager =
+[
+    [ "__init__", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a561bd3b423a0fd1b4ddd73deea600446", null ],
+    [ "format_quiz_history", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a73effc2170b0dbf579a7ff8aa652e22f", null ],
+    [ "format_short_statistics", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#aaaa6ac7ba93dd260a7a6f90bf053949c", null ],
+    [ "format_user_statistics", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a0a35593780457b15368fe9d6fe4994d3", null ],
+    [ "get_average_score", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#af7eb5cee4b63052b445f8bc9591228f9", null ],
+    [ "get_best_category", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a30e3576eec7aa21ba3a3d322dcf39cb3", null ],
+    [ "get_best_quiz", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a3d21c4b2178ebcd289cb0a3da2935486", null ],
+    [ "get_best_score", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a8fea62c84febec77dc1cfb68bd913865", null ],
+    [ "get_category_score", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a9581acb9ff1f041ebd3d52a4530a361b", null ],
+    [ "get_category_statistics", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a36ecf289ea79790d29fd9a595ed95668", null ],
+    [ "get_last_quiz", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a483cd8772819820243b73d9b73773075", null ],
+    [ "get_last_quiz_date", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#ac723bd240ca6cfef502c7ad3803b0768", null ],
+    [ "get_quiz_history", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a19df3ddd55a0e22c7dd8049ab4afd410", null ],
+    [ "get_total_correct_answers", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#acf8cf983643d6d38ca447c302f2c957d", null ],
+    [ "get_total_questions_answered", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#add7e219d6fa9985f8ca3473350da329f", null ],
+    [ "get_total_sessions", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#ac3691f818711a55e21c2cbd94403d070", null ],
+    [ "get_user_statistics", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#ada1a0fd930d17c13ad8a0466ab0a20f6", null ],
+    [ "get_worst_category", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#ac24f8d89a58b55ea73d3aa7e663dee4b", null ],
+    [ "get_worst_score", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a1068726ff7615298aaf0f9daa04a13a1", null ],
+    [ "save_answer_details", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a84cc138bbccc29fee15c74ab7b3de8b6", null ],
+    [ "save_quiz_result", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a2c14a1bc8e58fb71d603456e711305d0", null ],
+    [ "db", "classmodels_1_1statistics__manager_1_1_statistics_manager.html#a41dfee7048ed8d4f081ee17a8bf0ecb8", null ]
+];
